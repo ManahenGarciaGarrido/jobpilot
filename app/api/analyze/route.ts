@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { analyzeJobMatch } from "@/lib/claude";
+import { analyzeJobMatch } from "@/lib/groq";
 
 export async function POST(req: NextRequest) {
   try {

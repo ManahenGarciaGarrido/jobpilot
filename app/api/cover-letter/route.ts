@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { generateCoverLetter } from "@/lib/claude";
+import { generateCoverLetter } from "@/lib/groq";
 
 export async function POST(req: NextRequest) {
   try {

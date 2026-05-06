@@ -99,7 +99,9 @@ export default function StatsPanel({ applications }: Props) {
               <XAxis dataKey="name" tick={{ fill: "#6b6b88", fontSize: 11 }} axisLine={false} tickLine={false} />
               <YAxis tick={{ fill: "#6b6b88", fontSize: 11 }} axisLine={false} tickLine={false} allowDecimals={false} />
               <Tooltip
-                contentStyle={{ background: "#1a1a25", border: "1px solid #2e2e42", borderRadius: 8, fontSize: 13 }}
+                contentStyle={{ background: "#1a1a25", border: "1px solid #2e2e42", borderRadius: 8, fontSize: 13, color: "#e8e8f0" }}
+                labelStyle={{ color: "#e8e8f0" }}
+                itemStyle={{ color: "#e8e8f0" }}
                 cursor={{ fill: "rgba(124,58,237,0.08)" }}
               />
               <Bar dataKey="count" radius={[4, 4, 0, 0]}>
@@ -143,7 +145,9 @@ export default function StatsPanel({ applications }: Props) {
                 )}
               />
               <Tooltip
-                contentStyle={{ background: "#1a1a25", border: "1px solid #2e2e42", borderRadius: 8, fontSize: 13 }}
+                contentStyle={{ background: "#1a1a25", border: "1px solid #2e2e42", borderRadius: 8, fontSize: 13, color: "#e8e8f0" }}
+                labelStyle={{ color: "#e8e8f0" }}
+                itemStyle={{ color: "#e8e8f0" }}
               />
             </PieChart>
           </ResponsiveContainer>
